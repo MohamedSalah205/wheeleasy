@@ -4,11 +4,11 @@ import 'package:wheeleasy/home_screen.dart';
 import 'package:wheeleasy/sensor_data_provider.dart';
 import 'package:wheeleasy/ServerConfig.dart';
 
-import 'package:wheeleasy/authentication_screen.dart'; // Add this import
+import 'package:wheeleasy/authentication_screen.dart'; 
 
 void main() async {
-  WidgetsFlutterBinding.ensureInitialized(); // Required before async calls
-  await ServerConfig.loadServerIp(); // Load saved IP address
+  WidgetsFlutterBinding.ensureInitialized();
+  await ServerConfig.loadServerIp(); 
   runApp(const MyApp());
 }
 
@@ -38,10 +38,10 @@ class MyApp extends StatelessWidget {
         ),
         themeMode: ThemeMode.system,
         home:
-            const AuthenticationScreen(), // Changed from HomeScreen to AuthenticationScreen
+            const AuthenticationScreen(), 
         routes: {
           '/home': (context) =>
-              const HomeScreen(), // Add this route for navigation after auth
+              const HomeScreen(), 
         },
       ),
     );
