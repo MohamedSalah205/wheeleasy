@@ -1,0 +1,60 @@
+name: wheeleasy
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cloud_firestore: ^5.6.4
+  firebase_core: ^3.12.0
+  local_auth: ^2.3.0
+  shared_preferences: ^2.5.2
+  provider: ^6.1.2
+  http: ^1.3.0
+  flutter_face_api: ^6.4.875
+  image_picker: ^1.1.2
+  uuid: ^4.5.1
+  google_maps_flutter: ^2.12.1
+  flutter_polyline_points: ^2.1.0
+  latlong2: ^0.9.1
+  flutter_map: ^8.1.1
+  cupertino_icons: ^1.0.8
+  web_socket_channel: ^3.0.2
+  flutter_joystick: ^0.2.1
+  font_awesome_flutter: ^10.8.0
+  geolocator: ^13.0.0
+  lottie: ^3.3.1
+  webview_flutter: ^4.12.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^4.0.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.jpeg"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/login.lottie
+    - assets/An.json
+
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
